@@ -1,5 +1,4 @@
 # AI-ML-Course-Lab
-A hands-on project to learn python and AI-ML
 
 To become an AI/ML programmer, you’ll want to build skills across math, programming, ML frameworks, and domain application :
 
